@@ -5,7 +5,7 @@ screenshots into the smallest PNG, losslessly.
 
 ## What it does
 
-`bot/main.ts` is a single-file, dependency-free PNG encoder (pure JavaScript,
+`main.ts` is a single-file, dependency-free PNG encoder (pure JavaScript,
 runs on Node 22 with no install step). It reads the 8 input screenshots from
 `$MAKEFUN_INPUT_DIR` and writes the re-encoded PNGs to `$MAKEFUN_OUTPUT_DIR`.
 
@@ -37,7 +37,7 @@ Verified on Node v22.23.5 (the grading runtime) as well as Node v24.
 ## Run
 
 ```sh
-MAKEFUN_INPUT_DIR=<input-dir> MAKEFUN_OUTPUT_DIR=<output-dir> node bot/main.ts
+MAKEFUN_INPUT_DIR=<input-dir> MAKEFUN_OUTPUT_DIR=<output-dir> node main.ts
 ```
 
 ## License
